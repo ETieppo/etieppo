@@ -16,9 +16,9 @@
       "since_unix": 1792607987
     },
     "crystal": {
-      "rank": 18,
-      "previous_rank": null,
-      "since_unix": 1796048023
+      "rank": 19,
+      "previous_rank": 18,
+      "since_unix": 1796362328
     },
     "css": {
       "rank": 9,
@@ -26,9 +26,9 @@
       "since_unix": 1794919770
     },
     "dart": {
-      "rank": 14,
-      "previous_rank": 11,
-      "since_unix": 1792831267
+      "rank": 15,
+      "previous_rank": 14,
+      "since_unix": 1796362328
     },
     "glsl": {
       "rank": 7,
@@ -36,9 +36,9 @@
       "since_unix": 1794919770
     },
     "go": {
-      "rank": 22,
-      "previous_rank": null,
-      "since_unix": 1796048023
+      "rank": 13,
+      "previous_rank": 22,
+      "since_unix": 1796362328
     },
     "html": {
       "rank": 11,
@@ -46,9 +46,9 @@
       "since_unix": 1793270606
     },
     "java": {
-      "rank": 19,
-      "previous_rank": 18,
-      "since_unix": 1796048023
+      "rank": 20,
+      "previous_rank": 19,
+      "since_unix": 1796362328
     },
     "kotlin": {
       "rank": 24,
@@ -66,14 +66,14 @@
       "since_unix": 1796048023
     },
     "php": {
-      "rank": 17,
-      "previous_rank": 16,
-      "since_unix": 1795091592
+      "rank": 18,
+      "previous_rank": 17,
+      "since_unix": 1796362328
     },
     "python": {
-      "rank": 15,
-      "previous_rank": null,
-      "since_unix": 1795091592
+      "rank": 16,
+      "previous_rank": 15,
+      "since_unix": 1796362328
     },
     "qml": {
       "rank": 5,
@@ -91,19 +91,19 @@
       "since_unix": 1794919770
     },
     "swift": {
-      "rank": 21,
-      "previous_rank": 20,
-      "since_unix": 1796048023
+      "rank": 22,
+      "previous_rank": 21,
+      "since_unix": 1796362328
     },
     "tree_sitter_query": {
-      "rank": 16,
-      "previous_rank": 15,
-      "since_unix": 1795091592
+      "rank": 17,
+      "previous_rank": 16,
+      "since_unix": 1796362328
     },
     "twig": {
-      "rank": 20,
-      "previous_rank": 19,
-      "since_unix": 1796048023
+      "rank": 21,
+      "previous_rank": 20,
+      "since_unix": 1796362328
     },
     "typescript": {
       "rank": 1,
@@ -111,9 +111,9 @@
       "since_unix": 1793270606
     },
     "vim_script": {
-      "rank": 13,
-      "previous_rank": 10,
-      "since_unix": 1792831267
+      "rank": 14,
+      "previous_rank": 13,
+      "since_unix": 1796362328
     },
     "zig": {
       "rank": 10,
