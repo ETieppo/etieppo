@@ -56,9 +56,9 @@
       "since_unix": 1796048023
     },
     "lua": {
-      "rank": 3,
-      "previous_rank": 4,
-      "since_unix": 1795349945
+      "rank": 2,
+      "previous_rank": 3,
+      "since_unix": 1796478158
     },
     "makefile": {
       "rank": 23,
@@ -81,9 +81,9 @@
       "since_unix": 1792831267
     },
     "rust": {
-      "rank": 2,
-      "previous_rank": 3,
-      "since_unix": 1794048866
+      "rank": 3,
+      "previous_rank": 2,
+      "since_unix": 1796478158
     },
     "shell": {
       "rank": 6,
