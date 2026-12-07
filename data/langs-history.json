@@ -11,9 +11,9 @@
       "since_unix": 1795349945
     },
     "cmake": {
-      "rank": 12,
-      "previous_rank": 9,
-      "since_unix": 1792607987
+      "rank": 13,
+      "previous_rank": 12,
+      "since_unix": 1796659662
     },
     "crystal": {
       "rank": 19,
@@ -36,9 +36,9 @@
       "since_unix": 1794919770
     },
     "go": {
-      "rank": 13,
-      "previous_rank": 22,
-      "since_unix": 1796362328
+      "rank": 12,
+      "previous_rank": 13,
+      "since_unix": 1796659662
     },
     "html": {
       "rank": 11,
