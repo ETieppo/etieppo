@@ -56,9 +56,9 @@
       "since_unix": 1796048023
     },
     "lua": {
-      "rank": 2,
-      "previous_rank": 3,
-      "since_unix": 1796478158
+      "rank": 1,
+      "previous_rank": 2,
+      "since_unix": 1796933216
     },
     "makefile": {
       "rank": 23,
@@ -106,9 +106,9 @@
       "since_unix": 1796362328
     },
     "typescript": {
-      "rank": 1,
-      "previous_rank": 3,
-      "since_unix": 1793270606
+      "rank": 2,
+      "previous_rank": 1,
+      "since_unix": 1796933216
     },
     "vim_script": {
       "rank": 14,

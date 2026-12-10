@@ -157,6 +157,29 @@
     <circle id="bubbleBase" cx="0" cy="0" r="17" fill="none" stroke="none" />
 
     
+          <g id="icon_lua">
+            <g transform="scale(0.82) translate(-12,-4)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#42a5f5" d="M30 6a3.86 3.86 0 0 1-1.167 2.833 4.024 4.024 0 0 1-5.666 0A3.86 3.86 0 0 1 22 6a3.86 3.86 0 0 1 1.167-2.833 4.024 4.024 0 0 1 5.666 0A3.86 3.86 0 0 1 30 6m-9.208 5.208A10.6 10.6 0 0 0 13 8a10.6 10.6 0 0 0-7.792 3.208A10.6 10.6 0 0 0 2 19a10.6 10.6 0 0 0 3.208 7.792A10.6 10.6 0 0 0 13 30a10.6 10.6 0 0 0 7.792-3.208A10.6 10.6 0 0 0 24 19a10.6 10.6 0 0 0-3.208-7.792m-1.959 7.625a4.024 4.024 0 0 1-5.666 0 4.024 4.024 0 0 1 0-5.666 4.024 4.024 0 0 1 5.666 0 4.024 4.024 0 0 1 0 5.666"/></svg></g>
+          </g>
+
+          <g id="bubbleBar_lua">
+            <rect x="-14" y="10" width="28" height="4" rx="2"
+                  fill="rgba(0,245,255,0.25)"/>
+            <rect x="-14" y="10" width="7" height="4" rx="2"
+                  fill="rgba(0,245,255,0.95)"/>
+          </g>
+
+          <g id="bubble_lua">
+            <use href="#bubbleBase"/>
+            <g transform="translate(0,-6) scale(0.95)">
+              <use href="#icon_lua"/>
+            </g>
+            <g transform="translate(0,6)">
+              <use href="#bubbleBar_lua"/>
+            </g>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">25.86%</text>
+          </g>
+        
+
           <g id="icon_typescript">
             <g transform="scale(0.82) translate(-12,-4)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 16 16" fill="rgba(0,245,255,0.95)"><path fill="#0288d1" d="M2 2v12h12V2zm4 6h3v1H8v4H7V9H6zm5 0h2v1h-2v1h1a1.003 1.003 0 0 1 1 1v1a1.003 1.003 0 0 1-1 1h-2v-1h2v-1h-1a1.003 1.003 0 0 1-1-1V9a1.003 1.003 0 0 1 1-1"/></svg></g>
           </g>
@@ -176,30 +199,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_typescript"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">25.92%</text>
-          </g>
-        
-
-          <g id="icon_lua">
-            <g transform="scale(0.82) translate(-12,-4)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#42a5f5" d="M30 6a3.86 3.86 0 0 1-1.167 2.833 4.024 4.024 0 0 1-5.666 0A3.86 3.86 0 0 1 22 6a3.86 3.86 0 0 1 1.167-2.833 4.024 4.024 0 0 1 5.666 0A3.86 3.86 0 0 1 30 6m-9.208 5.208A10.6 10.6 0 0 0 13 8a10.6 10.6 0 0 0-7.792 3.208A10.6 10.6 0 0 0 2 19a10.6 10.6 0 0 0 3.208 7.792A10.6 10.6 0 0 0 13 30a10.6 10.6 0 0 0 7.792-3.208A10.6 10.6 0 0 0 24 19a10.6 10.6 0 0 0-3.208-7.792m-1.959 7.625a4.024 4.024 0 0 1-5.666 0 4.024 4.024 0 0 1 0-5.666 4.024 4.024 0 0 1 5.666 0 4.024 4.024 0 0 1 0 5.666"/></svg></g>
-          </g>
-
-          <g id="bubbleBar_lua">
-            <rect x="-14" y="10" width="28" height="4" rx="2"
-                  fill="rgba(0,245,255,0.25)"/>
-            <rect x="-14" y="10" width="6" height="4" rx="2"
-                  fill="rgba(0,245,255,0.95)"/>
-          </g>
-
-          <g id="bubble_lua">
-            <use href="#bubbleBase"/>
-            <g transform="translate(0,-6) scale(0.95)">
-              <use href="#icon_lua"/>
-            </g>
-            <g transform="translate(0,6)">
-              <use href="#bubbleBar_lua"/>
-            </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">21.49%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">24.47%</text>
           </g>
         
 
@@ -222,7 +222,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_rust"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">21.08%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">19.91%</text>
           </g>
         
 
@@ -233,7 +233,7 @@
           <g id="bubbleBar_c__">
             <rect x="-14" y="10" width="28" height="4" rx="2"
                   fill="rgba(0,245,255,0.25)"/>
-            <rect x="-14" y="10" width="5" height="4" rx="2"
+            <rect x="-14" y="10" width="4" height="4" rx="2"
                   fill="rgba(0,245,255,0.95)"/>
           </g>
 
@@ -245,7 +245,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_c__"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">16.93%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">15.99%</text>
           </g>
         
 
@@ -268,7 +268,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_qml"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">4.12%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">3.89%</text>
           </g>
         
 
@@ -291,7 +291,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_shell"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">2.01%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.90%</text>
           </g>
         
 
@@ -314,7 +314,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_glsl"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.52%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.43%</text>
           </g>
         
 
@@ -337,7 +337,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_c"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.42%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.34%</text>
           </g>
         
 
@@ -360,7 +360,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_css"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.40%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.32%</text>
           </g>
         
 
@@ -383,7 +383,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_zig"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.93%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.88%</text>
           </g>
         
 
@@ -406,7 +406,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_html"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.76%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.71%</text>
           </g>
         
 
@@ -429,7 +429,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_go"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.58%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.55%</text>
           </g>
         
 
@@ -452,7 +452,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_cmake"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.49%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.47%</text>
           </g>
         
 
@@ -475,7 +475,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_vim_script"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.38%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.36%</text>
           </g>
         
 
@@ -498,7 +498,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_dart"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.35%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.33%</text>
           </g>
         
 
@@ -736,7 +736,7 @@
   
           <g class="bubble">
             <g>
-              <use href="#bubble_typescript"/>
+              <use href="#bubble_lua"/>
               <animateTransform attributeName="transform" type="scale"
                 values="0.88;1.12;1.12" keyTimes="0;0.2222;1"
                 dur="40.5s" repeatCount="indefinite" begin="0.0s"/>
@@ -753,7 +753,7 @@
 
           <g class="bubble">
             <g>
-              <use href="#bubble_lua"/>
+              <use href="#bubble_typescript"/>
               <animateTransform attributeName="transform" type="scale"
                 values="0.90;1.16;1.16" keyTimes="0;0.2222;1"
                 dur="40.5s" repeatCount="indefinite" begin="1.5s"/>
