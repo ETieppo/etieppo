@@ -5,62 +5,62 @@
     .phrase{ font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial; font-style:italic; }
   </style>
   <g id="lang_lua">
-    <rect class="tile" x="3.0" y="3.0" width="480.2" height="322.0" fill="rgb(20,54,82)"/>
+    <rect class="tile" x="3.0" y="3.0" width="480.4" height="322.1" fill="rgb(20,54,82)"/>
     <g transform="translate(13.0 13.0) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#42a5f5" d="M30 6a3.86 3.86 0 0 1-1.167 2.833 4.024 4.024 0 0 1-5.666 0A3.86 3.86 0 0 1 22 6a3.86 3.86 0 0 1 1.167-2.833 4.024 4.024 0 0 1 5.666 0A3.86 3.86 0 0 1 30 6m-9.208 5.208A10.6 10.6 0 0 0 13 8a10.6 10.6 0 0 0-7.792 3.208A10.6 10.6 0 0 0 2 19a10.6 10.6 0 0 0 3.208 7.792A10.6 10.6 0 0 0 13 30a10.6 10.6 0 0 0 7.792-3.208A10.6 10.6 0 0 0 24 19a10.6 10.6 0 0 0-3.208-7.792m-1.959 7.625a4.024 4.024 0 0 1-5.666 0 4.024 4.024 0 0 1 0-5.666 4.024 4.024 0 0 1 5.666 0 4.024 4.024 0 0 1 0 5.666"/></svg></g>
     <text class="name" x="51.0" y="35.0" font-size="20.0" fill="rgb(161,209,247)">Lua</text>
-    <g class="trend trend-rising"><title>Rising in ranking</title><text x="458.2" y="28.0" text-anchor="middle" dominant-baseline="central" font-size="30.0" fill="rgb(48,232,94)" transform="rotate(-90 458.2 28.0)">»</text></g>
-    <text class="pct" x="13.0" y="59.5" font-size="15.0" fill="rgb(226,230,233)">32.17%</text>
+    <g class="trend trend-rising"><title>Rising in ranking</title><text x="458.4" y="28.0" text-anchor="middle" dominant-baseline="central" font-size="30.0" fill="rgb(48,232,94)" transform="rotate(-90 458.4 28.0)">»</text></g>
+    <text class="pct" x="13.0" y="59.5" font-size="15.0" fill="rgb(226,230,233)">32.20%</text>
     <text class="phrase" x="13.0" y="80.1" font-size="14.0" fill="rgb(188,211,230)">Água mole em pedra dura, tanto bate até que fura.</text>
   </g>
   <g id="lang_typescript">
-    <rect class="tile" x="489.2" y="3.0" width="407.8" height="322.0" fill="rgb(9,27,37)"/>
-    <g transform="translate(499.2 13.0) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 16 16" fill="rgba(0,245,255,0.95)"><path fill="#0288d1" d="M2 2v12h12V2zm4 6h3v1H8v4H7V9H6zm5 0h2v1h-2v1h1a1.003 1.003 0 0 1 1 1v1a1.003 1.003 0 0 1-1 1h-2v-1h2v-1h-1a1.003 1.003 0 0 1-1-1V9a1.003 1.003 0 0 1 1-1"/></svg></g>
-    <text class="name" x="537.2" y="35.0" font-size="20.0" fill="rgb(161,217,247)">TypeScript</text>
+    <rect class="tile" x="489.4" y="3.0" width="407.6" height="322.1" fill="rgb(9,27,37)"/>
+    <g transform="translate(499.4 13.0) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 16 16" fill="rgba(0,245,255,0.95)"><path fill="#0288d1" d="M2 2v12h12V2zm4 6h3v1H8v4H7V9H6zm5 0h2v1h-2v1h1a1.003 1.003 0 0 1 1 1v1a1.003 1.003 0 0 1-1 1h-2v-1h2v-1h-1a1.003 1.003 0 0 1-1-1V9a1.003 1.003 0 0 1 1-1"/></svg></g>
+    <text class="name" x="537.4" y="35.0" font-size="20.0" fill="rgb(161,217,247)">TypeScript</text>
     <g class="trend trend-falling"><title>Falling in ranking</title><text x="872.0" y="28.0" text-anchor="middle" dominant-baseline="central" font-size="30.0" fill="rgb(234,72,67)" transform="rotate(90 872.0 28.0)">»</text></g>
-    <text class="pct" x="499.2" y="59.5" font-size="15.0" fill="rgb(226,231,233)">21.76%</text>
-    <text class="phrase" x="499.2" y="80.1" font-size="14.0" fill="rgb(188,215,230)">Caiu do cavalo e do pônei.</text>
+    <text class="pct" x="499.4" y="59.5" font-size="15.0" fill="rgb(226,231,233)">21.75%</text>
+    <text class="phrase" x="499.4" y="80.1" font-size="14.0" fill="rgb(188,215,230)">Caiu do cavalo e do pônei.</text>
   </g>
   <g id="lang_rust">
-    <rect class="tile" x="3.0" y="331.0" width="310.2" height="405.5" fill="rgb(72,31,18)"/>
-    <g transform="translate(13.0 341.0) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#ff7043" d="m30 12-4-2V6h-4l-2-4-4 2-4-2-2 4H6v4l-4 2 2 4-2 4 4 2v4h4l2 4 4-2 4 2 2-4h4v-4l4-2-2-4ZM6 16a9.9 9.9 0 0 1 .842-4H10v8H6.842A9.9 9.9 0 0 1 6 16m10 10a9.98 9.98 0 0 1-7.978-4H16v-2h-2v-2h4c.819.819.297 2.308 1.179 3.37a1.89 1.89 0 0 0 1.46.63h3.34A9.98 9.98 0 0 1 16 26m-2-12v-2h4a1 1 0 0 1 0 2Zm11.158 6H24a2.006 2.006 0 0 1-2-2 2 2 0 0 0-2-2 3 3 0 0 0 3-3q0-.08-.004-.161A3.115 3.115 0 0 0 19.83 10H8.022a9.986 9.986 0 0 1 17.136 10"/></svg></g>
-    <text class="name" x="51.0" y="363.0" font-size="20.0" fill="rgb(247,181,161)">Rust</text>
-    <g class="trend trend-steady"><title>Same ranking position</title><text x="288.2" y="356.0" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,228,226)" transform="rotate(0 288.2 356.0)">≈</text></g>
-    <text class="pct" x="13.0" y="387.5" font-size="15.0" fill="rgb(233,228,226)">19.60%</text>
+    <rect class="tile" x="3.0" y="331.1" width="310.2" height="405.5" fill="rgb(72,31,18)"/>
+    <g transform="translate(13.0 341.1) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#ff7043" d="m30 12-4-2V6h-4l-2-4-4 2-4-2-2 4H6v4l-4 2 2 4-2 4 4 2v4h4l2 4 4-2 4 2 2-4h4v-4l4-2-2-4ZM6 16a9.9 9.9 0 0 1 .842-4H10v8H6.842A9.9 9.9 0 0 1 6 16m10 10a9.98 9.98 0 0 1-7.978-4H16v-2h-2v-2h4c.819.819.297 2.308 1.179 3.37a1.89 1.89 0 0 0 1.46.63h3.34A9.98 9.98 0 0 1 16 26m-2-12v-2h4a1 1 0 0 1 0 2Zm11.158 6H24a2.006 2.006 0 0 1-2-2 2 2 0 0 0-2-2 3 3 0 0 0 3-3q0-.08-.004-.161A3.115 3.115 0 0 0 19.83 10H8.022a9.986 9.986 0 0 1 17.136 10"/></svg></g>
+    <text class="name" x="51.0" y="363.1" font-size="20.0" fill="rgb(247,181,161)">Rust</text>
+    <g class="trend trend-steady"><title>Same ranking position</title><text x="288.2" y="356.1" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,228,226)" transform="rotate(0 288.2 356.1)">≈</text></g>
+    <text class="pct" x="13.0" y="387.6" font-size="15.0" fill="rgb(233,228,226)">19.59%</text>
     <text class="phrase" x="13.0" y="408.1" font-size="14.0" fill="rgb(230,198,188)">Mais útil que fita isolante.</text>
   </g>
   <g id="lang_c__">
-    <rect class="tile" x="319.2" y="331.0" width="577.8" height="190.3" fill="rgb(9,28,38)"/>
-    <g transform="translate(329.2 341.0) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#0288d1" d="M28 14v-4h-2v4h-6v-4h-2v4h-4v2h4v4h2v-4h6v4h2v-4h4v-2z"/><path fill="#0288d1" d="M13.563 22A5.57 5.57 0 0 1 8 16.437v-2.873A5.57 5.57 0 0 1 13.563 8H18V2h-4.437A11.563 11.563 0 0 0 2 13.563v2.873A11.564 11.564 0 0 0 13.563 28H18v-6Z"/></svg></g>
-    <text class="name" x="367.2" y="363.0" font-size="20.0" fill="rgb(161,217,247)">C++</text>
-    <g class="trend trend-steady"><title>Same ranking position</title><text x="872.0" y="356.0" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(226,231,233)" transform="rotate(0 872.0 356.0)">≈</text></g>
-    <text class="pct" x="329.2" y="387.5" font-size="15.0" fill="rgb(226,231,233)">14.22%</text>
+    <rect class="tile" x="319.2" y="331.1" width="577.8" height="190.2" fill="rgb(9,28,38)"/>
+    <g transform="translate(329.2 341.1) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#0288d1" d="M28 14v-4h-2v4h-6v-4h-2v4h-4v2h4v4h2v-4h6v4h2v-4h4v-2z"/><path fill="#0288d1" d="M13.563 22A5.57 5.57 0 0 1 8 16.437v-2.873A5.57 5.57 0 0 1 13.563 8H18V2h-4.437A11.563 11.563 0 0 0 2 13.563v2.873A11.564 11.564 0 0 0 13.563 28H18v-6Z"/></svg></g>
+    <text class="name" x="367.2" y="363.1" font-size="20.0" fill="rgb(161,217,247)">C++</text>
+    <g class="trend trend-steady"><title>Same ranking position</title><text x="872.0" y="356.1" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(226,231,233)" transform="rotate(0 872.0 356.1)">≈</text></g>
+    <text class="pct" x="329.2" y="387.6" font-size="15.0" fill="rgb(226,231,233)">14.21%</text>
     <text class="phrase" x="329.2" y="408.1" font-size="14.0" fill="rgb(188,215,230)">Vida que segue.</text>
   </g>
   <g id="lang_qml">
-    <rect class="tile" x="319.2" y="527.3" width="316.8" height="209.3" fill="rgb(13,51,18)"/>
+    <rect class="tile" x="319.2" y="527.3" width="316.8" height="209.2" fill="rgb(13,51,18)"/>
     <g transform="translate(329.2 537.3) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path d="M27.3,5H5.886L2,8.958V26H26.114L30,22.042V5ZM16.9,23.07l-1.828.852L13.5,21.331a3.968,3.968,0,0,1-1.082.106c-1.845,0-3.123-.5-3.85-1.49a8.03,8.03,0,0,1-1.082-4.7,8.351,8.351,0,0,1,1.1-4.773,4.379,4.379,0,0,1,3.833-1.561c1.828,0,3.087.515,3.833,1.544a8.351,8.351,0,0,1,1.1,4.773,10.809,10.809,0,0,1-.452,3.44,3.9,3.9,0,0,1-1.473,2Zm5.848-1.67a2.735,2.735,0,0,1-2.168-.692A4.192,4.192,0,0,1,20,18.1V14H19V12h1V9h2v3h2v2H22v3.9a3.907,3.907,0,0,0,.168,1.437c.112.231.393.355.86.355l1.533-.053.093,1.544A12.519,12.519,0,0,1,22.748,21.4ZM12.416,10.614a2.4,2.4,0,0,0-2.289,1.1,7.657,7.657,0,0,0-.6,3.513,7.131,7.131,0,0,0,.6,3.442A2.44,2.44,0,0,0,12.433,19.7a2.417,2.417,0,0,0,2.289-1.011,7.343,7.343,0,0,0,.586-3.442,7.692,7.692,0,0,0-.6-3.531A2.4,2.4,0,0,0,12.416,10.614Z" style="fill:#41cd52"/></svg></g>
     <text class="name" x="367.2" y="559.3" font-size="20.0" fill="rgb(174,234,181)">QML</text>
     <g class="trend trend-steady"><title>Same ranking position</title><text x="610.9" y="552.3" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(226,233,227)" transform="rotate(0 610.9 552.3)">≈</text></g>
     <text class="pct" x="329.2" y="583.8" font-size="15.0" fill="rgb(226,233,227)">3.46%</text>
-    <text class="phrase" x="329.2" y="604.3" font-size="14.0" fill="rgb(188,230,193)">Não se faz omelete sem quebrar os</text>
-    <text class="phrase" x="329.2" y="622.5" font-size="14.0" fill="rgb(188,230,193)">ovos.</text>
+    <text class="phrase" x="329.2" y="604.4" font-size="14.0" fill="rgb(188,230,193)">Não se faz omelete sem quebrar os</text>
+    <text class="phrase" x="329.2" y="622.6" font-size="14.0" fill="rgb(188,230,193)">ovos.</text>
   </g>
   <g id="lang_shell">
-    <rect class="tile" x="641.9" y="527.3" width="255.1" height="209.3" fill="rgb(47,20,12)"/>
+    <rect class="tile" x="641.9" y="527.3" width="255.1" height="209.2" fill="rgb(47,20,12)"/>
     <g transform="translate(651.9 537.3) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 16 16" fill="rgba(0,245,255,0.95)"><path fill="#ff7043" d="M2 2a1 1 0 0 0-1 1v10c0 .554.446 1 1 1h12c.554 0 1-.446 1-1V3a1 1 0 0 0-1-1zm0 3h12v8H2zm1 2 2 2-2 2 1 1 3-3-3-3zm5 3.5V12h5v-1.5z"/></svg></g>
     <text class="name" x="689.9" y="559.3" font-size="20.0" fill="rgb(247,181,161)">Shell</text>
     <g class="trend trend-steady"><title>Same ranking position</title><text x="872.0" y="552.3" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,228,226)" transform="rotate(0 872.0 552.3)">≈</text></g>
     <text class="pct" x="651.9" y="583.8" font-size="15.0" fill="rgb(233,228,226)">1.69%</text>
-    <text class="phrase" x="651.9" y="604.3" font-size="14.0" fill="rgb(230,198,188)">Pau que nasce torto, morre</text>
-    <text class="phrase" x="651.9" y="622.5" font-size="14.0" fill="rgb(230,198,188)">torto.</text>
+    <text class="phrase" x="651.9" y="604.4" font-size="14.0" fill="rgb(230,198,188)">Mais sério que gerente de</text>
+    <text class="phrase" x="651.9" y="622.6" font-size="14.0" fill="rgb(230,198,188)">banco.</text>
   </g>
   <g id="lang_glsl">
-    <rect class="tile" x="3.0" y="742.5" width="418.1" height="117.0" fill="rgb(21,8,23)"/>
-    <g transform="translate(13.0 752.5) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 24 24" fill="rgba(0,245,255,0.95)"><path fill="#ab47bc" d="M10.469 17.102a4.083 4.083 0 1 1-8.166 0 4.083 4.083 0 0 1 8.166 0m5.069-9.666a4.083 4.083 0 1 0-5.446 3.296c3.13 1.231 3.867 2.474 3.475 5.828a4.083 4.083 0 1 0 5.446-3.295c-3.13-1.232-3.869-2.475-3.475-5.829"/></svg></g>
-    <text class="name" x="51.0" y="774.5" font-size="20.0" fill="rgb(221,180,228)">GLSL</text>
-    <g class="trend trend-steady"><title>Same ranking position</title><text x="396.1" y="767.5" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(232,226,233)" transform="rotate(0 396.1 767.5)">≈</text></g>
-    <text class="pct" x="13.0" y="799.0" font-size="15.0" fill="rgb(232,226,233)">1.27%</text>
-    <text class="phrase" x="13.0" y="819.6" font-size="14.0" fill="rgb(224,188,230)">Saí do Vim, só não sei como.</text>
+    <rect class="tile" x="3.0" y="742.6" width="418.1" height="117.0" fill="rgb(21,8,23)"/>
+    <g transform="translate(13.0 752.6) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 24 24" fill="rgba(0,245,255,0.95)"><path fill="#ab47bc" d="M10.469 17.102a4.083 4.083 0 1 1-8.166 0 4.083 4.083 0 0 1 8.166 0m5.069-9.666a4.083 4.083 0 1 0-5.446 3.296c3.13 1.231 3.867 2.474 3.475 5.828a4.083 4.083 0 1 0 5.446-3.295c-3.13-1.232-3.869-2.475-3.475-5.829"/></svg></g>
+    <text class="name" x="51.0" y="774.6" font-size="20.0" fill="rgb(221,180,228)">GLSL</text>
+    <g class="trend trend-steady"><title>Same ranking position</title><text x="396.1" y="767.6" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(232,226,233)" transform="rotate(0 396.1 767.6)">≈</text></g>
+    <text class="pct" x="13.0" y="799.1" font-size="15.0" fill="rgb(232,226,233)">1.27%</text>
+    <text class="phrase" x="13.0" y="819.6" font-size="14.0" fill="rgb(224,188,230)">Sexta-feira não se mexe em produção.</text>
   </g>
   <g id="lang_c">
     <rect class="tile" x="3.0" y="865.6" width="418.1" height="115.0" fill="rgb(9,27,37)"/>
@@ -68,8 +68,7 @@
     <text class="name" x="51.0" y="897.6" font-size="20.0" fill="rgb(161,217,247)">C</text>
     <g class="trend trend-steady"><title>Same ranking position</title><text x="396.1" y="890.6" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(226,231,233)" transform="rotate(0 396.1 890.6)">≈</text></g>
     <text class="pct" x="13.0" y="922.1" font-size="15.0" fill="rgb(226,231,233)">1.19%</text>
-    <text class="phrase" x="13.0" y="942.6" font-size="14.0" fill="rgb(188,215,230)">Pau pra toda obra, mas meio que pra metade das</text>
-    <text class="phrase" x="13.0" y="960.8" font-size="14.0" fill="rgb(188,215,230)">obras.</text>
+    <text class="phrase" x="13.0" y="942.6" font-size="14.0" fill="rgb(188,215,230)">Quem testa em produção vive perigosamente.</text>
   </g>
   <g id="lang_css">
     <rect class="tile" x="3.0" y="986.6" width="418.1" height="114.6" fill="rgb(14,8,23)"/>
@@ -77,22 +76,22 @@
     <text class="name" x="51.0" y="1018.6" font-size="20.0" fill="rgb(198,180,228)">CSS</text>
     <g class="trend trend-steady"><title>Same ranking position</title><text x="396.1" y="1011.6" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(228,226,233)" transform="rotate(0 396.1 1011.6)">≈</text></g>
     <text class="pct" x="13.0" y="1043.1" font-size="15.0" fill="rgb(228,226,233)">1.18%</text>
-    <text class="phrase" x="13.0" y="1063.6" font-size="14.0" fill="rgb(204,188,230)">Nada se cria, tudo se copia.</text>
+    <text class="phrase" x="13.0" y="1063.6" font-size="14.0" fill="rgb(204,188,230)">Cachorro que late não morde.</text>
   </g>
   <g id="lang_zig">
-    <rect class="tile" x="427.1" y="742.5" width="237.4" height="184.7" fill="rgb(44,31,11)"/>
-    <g transform="translate(437.1 752.5) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#f9a825" d="M2 8h6v4H2zm8 0h12v4H10zm0 12h12v4H10zm14 0h2v4h-2zM8 20l-3 4H2V12h4v8zm14-8h-6l-6 8h6z"/><path fill="#f9a825" d="M16 20h-6l-6 8m12-16h6l6-8m2 4v16h-4V12h-2l3-4z"/></svg></g>
-    <text class="name" x="475.1" y="774.5" font-size="20.0" fill="rgb(247,214,161)">Zig</text>
-    <g class="trend trend-steady"><title>Same ranking position</title><text x="639.5" y="767.5" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,230,226)" transform="rotate(0 639.5 767.5)">≈</text></g>
-    <text class="pct" x="437.1" y="799.0" font-size="15.0" fill="rgb(233,230,226)">0.78%</text>
+    <rect class="tile" x="427.1" y="742.6" width="237.4" height="184.7" fill="rgb(44,31,11)"/>
+    <g transform="translate(437.1 752.6) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#f9a825" d="M2 8h6v4H2zm8 0h12v4H10zm0 12h12v4H10zm14 0h2v4h-2zM8 20l-3 4H2V12h4v8zm14-8h-6l-6 8h6z"/><path fill="#f9a825" d="M16 20h-6l-6 8m12-16h6l6-8m2 4v16h-4V12h-2l3-4z"/></svg></g>
+    <text class="name" x="475.1" y="774.6" font-size="20.0" fill="rgb(247,214,161)">Zig</text>
+    <g class="trend trend-steady"><title>Same ranking position</title><text x="639.5" y="767.6" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,230,226)" transform="rotate(0 639.5 767.6)">≈</text></g>
+    <text class="pct" x="437.1" y="799.1" font-size="15.0" fill="rgb(233,230,226)">0.78%</text>
     <text class="phrase" x="437.1" y="819.6" font-size="14.0" fill="rgb(230,214,188)">Tamanho P.</text>
   </g>
   <g id="lang_html">
-    <rect class="tile" x="670.5" y="742.5" width="226.5" height="184.7" fill="rgb(43,22,11)"/>
-    <g transform="translate(680.5 752.5) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#e65100" d="m4 4 2 22 10 2 10-2 2-22Zm19.72 7H11.28l.29 3h11.86l-.802 9.335L15.99 25l-6.635-1.646L8.93 19h3.02l.19 2 3.86.77 3.84-.77.29-4H8.84L8 8h16Z"/></svg></g>
-    <text class="name" x="718.5" y="774.5" font-size="20.0" fill="rgb(247,191,161)">HTML</text>
-    <g class="trend trend-steady"><title>Same ranking position</title><text x="872.0" y="767.5" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,228,226)" transform="rotate(0 872.0 767.5)">≈</text></g>
-    <text class="pct" x="680.5" y="799.0" font-size="15.0" fill="rgb(233,228,226)">0.63%</text>
+    <rect class="tile" x="670.5" y="742.6" width="226.5" height="184.7" fill="rgb(43,22,11)"/>
+    <g transform="translate(680.5 752.6) scale(1.2500)"><svg x="0" y="0" width="24" height="24" viewBox="0 0 32 32" fill="rgba(0,245,255,0.95)"><path fill="#e65100" d="m4 4 2 22 10 2 10-2 2-22Zm19.72 7H11.28l.29 3h11.86l-.802 9.335L15.99 25l-6.635-1.646L8.93 19h3.02l.19 2 3.86.77 3.84-.77.29-4H8.84L8 8h16Z"/></svg></g>
+    <text class="name" x="718.5" y="774.6" font-size="20.0" fill="rgb(247,191,161)">HTML</text>
+    <g class="trend trend-steady"><title>Same ranking position</title><text x="872.0" y="767.6" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(233,228,226)" transform="rotate(0 872.0 767.6)">≈</text></g>
+    <text class="pct" x="680.5" y="799.1" font-size="15.0" fill="rgb(233,228,226)">0.63%</text>
     <text class="phrase" x="680.5" y="819.6" font-size="14.0" fill="rgb(230,203,188)">Pra não dizer que não</text>
     <text class="phrase" x="680.5" y="837.8" font-size="14.0" fill="rgb(230,203,188)">falei das flores.</text>
   </g>
@@ -102,8 +101,8 @@
     <text class="name" x="475.1" y="965.3" font-size="20.0" fill="rgb(161,238,247)">Go</text>
     <g class="trend trend-steady"><title>Same ranking position</title><text x="637.9" y="958.3" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(226,232,233)" transform="rotate(0 637.9 958.3)">≈</text></g>
     <text class="pct" x="437.1" y="989.8" font-size="15.0" fill="rgb(226,232,233)">0.49%</text>
-    <text class="phrase" x="437.1" y="1010.3" font-size="14.0" fill="rgb(188,225,230)">Aquele arquivo de config</text>
-    <text class="phrase" x="437.1" y="1028.5" font-size="14.0" fill="rgb(188,225,230)">esquecido.</text>
+    <text class="phrase" x="437.1" y="1010.4" font-size="14.0" fill="rgb(188,225,230)">Aquele arquivo de config</text>
+    <text class="phrase" x="437.1" y="1028.6" font-size="14.0" fill="rgb(188,225,230)">esquecido.</text>
   </g>
   <g id="lang_cmake">
     <rect class="tile" x="668.9" y="933.3" width="228.1" height="167.9" fill="rgb(10,27,42)"/>
@@ -111,8 +110,8 @@
     <text class="name" x="716.9" y="965.3" font-size="20.0" fill="rgb(164,207,244)">CMake</text>
     <g class="trend trend-steady"><title>Same ranking position</title><text x="872.0" y="958.3" text-anchor="middle" dominant-baseline="central" font-size="22.0" fill="rgb(226,230,233)" transform="rotate(0 872.0 958.3)">≈</text></g>
     <text class="pct" x="678.9" y="989.8" font-size="15.0" fill="rgb(226,230,233)">0.41%</text>
-    <text class="phrase" x="678.9" y="1010.3" font-size="14.0" fill="rgb(188,210,230)">Pintinho que ainda vai</text>
-    <text class="phrase" x="678.9" y="1028.5" font-size="14.0" fill="rgb(188,210,230)">virar galo.</text>
+    <text class="phrase" x="678.9" y="1010.4" font-size="14.0" fill="rgb(188,210,230)">Pintinho que ainda vai</text>
+    <text class="phrase" x="678.9" y="1028.6" font-size="14.0" fill="rgb(188,210,230)">virar galo.</text>
   </g>
   <g id="lang_vim_script">
     <rect class="tile" x="3.0" y="1107.2" width="218.2" height="155.8" fill="rgb(15,36,16)"/>
