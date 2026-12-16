@@ -176,7 +176,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_lua"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">32.20%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">32.27%</text>
           </g>
         
 
@@ -199,7 +199,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_typescript"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">21.75%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">21.73%</text>
           </g>
         
 
@@ -222,7 +222,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_rust"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">19.59%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">19.57%</text>
           </g>
         
 
@@ -245,7 +245,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_c__"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">14.21%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">14.20%</text>
           </g>
         
 
@@ -291,7 +291,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_shell"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.69%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">1.68%</text>
           </g>
         
 
