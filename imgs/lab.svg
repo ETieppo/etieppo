@@ -164,7 +164,7 @@
           <g id="bubbleBar_lua">
             <rect x="-14" y="10" width="28" height="4" rx="2"
                   fill="rgba(0,245,255,0.25)"/>
-            <rect x="-14" y="10" width="9" height="4" rx="2"
+            <rect x="-14" y="10" width="10" height="4" rx="2"
                   fill="rgba(0,245,255,0.95)"/>
           </g>
 
@@ -176,7 +176,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_lua"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">33.84%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">34.11%</text>
           </g>
         
 
@@ -199,7 +199,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_typescript"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">21.97%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">21.94%</text>
           </g>
         
 
@@ -222,7 +222,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_rust"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">18.56%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">18.54%</text>
           </g>
         
 
@@ -245,7 +245,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_c__"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">13.45%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">13.44%</text>
           </g>
         
 
@@ -268,7 +268,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_qml"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">3.38%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">3.18%</text>
           </g>
         
 
@@ -475,7 +475,7 @@
             <g transform="translate(0,6)">
               <use href="#bubbleBar_vim_script"/>
             </g>
-            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.31%</text>
+            <text class="bubblePct" x="0" y="38" text-anchor="middle">0.30%</text>
           </g>
         
 
