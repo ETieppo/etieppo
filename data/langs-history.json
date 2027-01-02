@@ -1,9 +1,9 @@
 {
   "langs": {
     "c": {
-      "rank": 9,
-      "previous_rank": 8,
-      "since_unix": 1797506078
+      "rank": 8,
+      "previous_rank": 9,
+      "since_unix": 1798890263
     },
     "c__": {
       "rank": 4,
@@ -16,14 +16,14 @@
       "since_unix": 1796659662
     },
     "crystal": {
-      "rank": 19,
-      "previous_rank": 18,
-      "since_unix": 1796362328
+      "rank": 16,
+      "previous_rank": 19,
+      "since_unix": 1798890263
     },
     "css": {
-      "rank": 7,
-      "previous_rank": 8,
-      "since_unix": 1797590818
+      "rank": 9,
+      "previous_rank": 7,
+      "since_unix": 1798890263
     },
     "dart": {
       "rank": 15,
@@ -31,9 +31,9 @@
       "since_unix": 1796362328
     },
     "glsl": {
-      "rank": 8,
-      "previous_rank": 7,
-      "since_unix": 1797590818
+      "rank": 7,
+      "previous_rank": 8,
+      "since_unix": 1798890263
     },
     "go": {
       "rank": 12,
@@ -66,14 +66,14 @@
       "since_unix": 1796048023
     },
     "php": {
-      "rank": 18,
-      "previous_rank": 17,
-      "since_unix": 1796362328
+      "rank": 19,
+      "previous_rank": 18,
+      "since_unix": 1798890263
     },
     "python": {
-      "rank": 16,
-      "previous_rank": 15,
-      "since_unix": 1796362328
+      "rank": 17,
+      "previous_rank": 16,
+      "since_unix": 1798890263
     },
     "qml": {
       "rank": 5,
@@ -96,9 +96,9 @@
       "since_unix": 1796362328
     },
     "tree_sitter_query": {
-      "rank": 17,
-      "previous_rank": 16,
-      "since_unix": 1796362328
+      "rank": 18,
+      "previous_rank": 17,
+      "since_unix": 1798890263
     },
     "twig": {
       "rank": 21,
